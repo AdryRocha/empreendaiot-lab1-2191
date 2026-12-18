@@ -14,4 +14,4 @@ def test_health_endpoint():
     assert dados["status"] == "ok"
 
     # Falha proposital para demonstrar a CI
-    assert dados["aluno_id"] == "aluno-2190"
+    assert dados["aluno_id"] == "aluno-2191"
