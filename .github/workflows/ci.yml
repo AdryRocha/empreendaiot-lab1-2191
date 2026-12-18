@@ -1,0 +1,23 @@
+name: CI-Nuvem-2191
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  validar-api:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias
+        run: pip install flask pytest
+
+      - name: Executar testes
+        run: pytest -v
